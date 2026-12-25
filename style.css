@@ -135,3 +135,11 @@ footer{padding:22px 0;color:#77717c;font-size:10px;border-top:1px solid var(--li
 .experience-card.feature-brown{background:linear-gradient(125deg,#8a5a36,#a06f47)}
 .experience-card.feature-dark{background:linear-gradient(125deg,#171719,#38383b)}
 .js main:not([data-view="accueil"]) .content-section[data-page].active{min-height:calc(100vh - 130px)}
+
+/* Choix du numéro à appeler */
+.call-choice summary{cursor:pointer;list-style:none}
+.call-choice summary::-webkit-details-marker{display:none}
+.call-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.call-options a{display:block;text-align:center;background:var(--purple);color:#fff;border-radius:10px;padding:10px;font-size:12px}
+.call-options strong{display:block}
+@media(max-width:360px){.call-options{grid-template-columns:1fr}}
