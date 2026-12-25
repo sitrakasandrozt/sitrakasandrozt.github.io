@@ -1,2 +1,2 @@
 User-agent: *
-Disallow: /assets/attestations/
+Disallow: /enquete.jpg
